@@ -1,3 +1,4 @@
+import pip
 import math
 import os
 import pandas as pd
